@@ -1,0 +1,28 @@
+{
+  "name": "rocket-validator",
+  "version": "1.0.0",
+  "description": "Audit websites for HTML validation and accessibility (WCAG) issues with Rocket Validator: W3C Validator, Axe Core and AccessLint Core on every page of a site, plus guides to fix each issue.",
+  "author": {
+    "name": "Rocket Validator",
+    "email": "support@rocketvalidator.com",
+    "url": "https://rocketvalidator.com"
+  },
+  "homepage": "https://rocketvalidator.com/mcp",
+  "repository": "https://github.com/rocketvalidator/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "html",
+    "w3c",
+    "axe",
+    "accesslint",
+    "validation",
+    "responsive"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://rocketvalidator.com/docs/mcp",
+  "supportUrl": "mailto:support@rocketvalidator.com",
+  "termsOfServiceUrl": "https://rocketvalidator.com/terms"
+}

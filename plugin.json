@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rocket-validator",
+  "version": "1.0.0",
+  "description": "Audit websites for HTML validation and accessibility (WCAG) issues with Rocket Validator: W3C Validator, Axe Core and AccessLint Core on every page of a site, plus guides to fix each issue.",
+  "author": {
+    "name": "Rocket Validator",
+    "email": "support@rocketvalidator.com",
+    "url": "https://rocketvalidator.com"
+  },
+  "homepage": "https://rocketvalidator.com/mcp",
+  "repository": "https://github.com/rocketvalidator/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "html",
+    "w3c",
+    "axe",
+    "accesslint",
+    "validation",
+    "responsive"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Rocket Validator",
+        "shortDescription": "HTML validation and accessibility audits of whole websites",
+        "longDescription": "Crawl a website and validate every page with W3C Validator, Axe Core and AccessLint Core. Triage issues by severity, read the guide to fix each one, and re-check pages after deploying.",
+        "developerName": "Rocket Validator",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://rocketvalidator.com",
+        "termsOfServiceURL": "https://rocketvalidator.com/terms",
+        "defaultPrompt": [
+          "Audit https://example.com for accessibility issues with Rocket Validator.",
+          "Find the accessibility issues my site has only on phones or in dark mode."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

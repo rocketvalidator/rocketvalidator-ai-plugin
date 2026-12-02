@@ -1,0 +1,17 @@
+{
+  "name": "rocket-validator",
+  "owner": {
+    "name": "Rocket Validator",
+    "email": "support@rocketvalidator.com"
+  },
+  "metadata": {
+    "description": "Rocket Validator's plugin: HTML validation and accessibility (WCAG) audits of whole websites."
+  },
+  "plugins": [
+    {
+      "name": "rocket-validator",
+      "source": "./",
+      "description": "HTML validation and accessibility (WCAG) audits with Rocket Validator."
+    }
+  ]
+}

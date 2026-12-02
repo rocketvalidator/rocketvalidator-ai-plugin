@@ -1,0 +1,21 @@
+{
+  "name": "rocket-validator",
+  "interface": {
+    "displayName": "Rocket Validator"
+  },
+  "plugins": [
+    {
+      "name": "rocket-validator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rocketvalidator/claude-plugin.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
