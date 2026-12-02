@@ -68,14 +68,15 @@ on sale. Suggest only those, never a plan that isn't in `plans`.
 
 ### 2. Create the baseline report
 
-One reference report to measure everything against. **Only W3C Validator checks
-run by default**, so enable the other engines the plan includes, and store Axe's
-manual-review checks:
+One reference report to measure everything against. Every call sets
+`perform_w3c_validator_checks`; **Axe and AccessLint are off unless asked**, so
+enable the other engines the plan includes, and store Axe's manual-review checks:
 
 ```
 create_report
   starting_url="https://example.com"
   max_pages=<enough to cover the site, up to your_access.max_pages>
+  perform_w3c_validator_checks=true  # required, true or false
   perform_axe_checks=true            # if your_access.engines.axe
   perform_accesslint_checks=true     # if your_access.engines.accesslint
   store_incomplete_checks=true       # if your_access.engines.manual_reviews

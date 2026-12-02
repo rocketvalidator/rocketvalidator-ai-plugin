@@ -69,7 +69,7 @@ needs Guest Accounts). Sort by `url`, `num_web_pages`, `w3c_validator_issues`,
 | `tags` | string | — | One tag per line, with a **real newline**: `"production\nclient-a"`; max 10, ≤50 chars each |
 | `rate_limit` | int | 1 | Requests/second |
 | `prefer_canonical_urls` | bool | true | |
-| `perform_w3c_validator_checks` | bool | **true** | HTML markup + inline CSS |
+| `perform_w3c_validator_checks` | bool | — | **Required**, `true` or `false`: HTML markup + inline CSS |
 | `perform_axe_checks` | bool | **false** | `engines.axe` |
 | `perform_accesslint_checks` | bool | **false** | `engines.accesslint` |
 | `store_incomplete_checks` | bool | **false** | Axe manual reviews (`engines.manual_reviews`) |
