@@ -21,14 +21,14 @@ triage the results and verify the fixes.
 **Claude Code**
 
 ```sh
-claude plugin marketplace add rocketvalidator/claude-plugin
+claude plugin marketplace add rocketvalidator/rocketvalidator-ai-plugin
 claude plugin install rocket-validator@rocket-validator
 ```
 
 **Codex and the ChatGPT desktop app**
 
 ```sh
-codex plugin marketplace add rocketvalidator/claude-plugin
+codex plugin marketplace add rocketvalidator/rocketvalidator-ai-plugin
 ```
 
 Then install Rocket Validator from the Plugins Directory.

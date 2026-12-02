@@ -8,7 +8,7 @@
     "url": "https://rocketvalidator.com"
   },
   "homepage": "https://rocketvalidator.com/mcp",
-  "repository": "https://github.com/rocketvalidator/claude-plugin",
+  "repository": "https://github.com/rocketvalidator/rocketvalidator-ai-plugin",
   "license": "MIT",
   "keywords": [
     "accessibility",
