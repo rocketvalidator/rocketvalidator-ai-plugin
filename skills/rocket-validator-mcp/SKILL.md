@@ -53,7 +53,7 @@ rejects your arguments.
 
 ### 1. Check what the user's plan allows
 
-Call `info` (it takes a `query` string; any short question works). Its
+Call `info` (it takes no arguments). Its
 `your_access` says what the user can use right now:
 
 - `engines`: `w3c_validator` (always), `axe`, `accesslint`, `manual_reviews`
