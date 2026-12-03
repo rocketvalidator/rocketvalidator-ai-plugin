@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rocket-validator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Audit websites for HTML validation and accessibility (WCAG) issues with Rocket Validator: W3C Validator, Axe Core and AccessLint Core on every page of a site, plus guides to fix each issue.",
   "author": {
     "name": "Rocket Validator",
