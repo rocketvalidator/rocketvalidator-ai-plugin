@@ -34,6 +34,7 @@
           "Write"
         ],
         "websiteURL": "https://rocketvalidator.com",
+        "privacyPolicyURL": "https://rocketvalidator.com/privacy",
         "termsOfServiceURL": "https://rocketvalidator.com/terms",
         "defaultPrompt": [
           "Audit https://example.com for accessibility issues with Rocket Validator.",

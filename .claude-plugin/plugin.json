@@ -24,5 +24,6 @@
   "icon": "./assets/icon.png",
   "documentationUrl": "https://rocketvalidator.com/docs/mcp",
   "supportUrl": "mailto:support@rocketvalidator.com",
-  "termsOfServiceUrl": "https://rocketvalidator.com/terms"
+  "termsOfServiceUrl": "https://rocketvalidator.com/terms",
+  "privacyPolicyUrl": "https://rocketvalidator.com/privacy"
 }

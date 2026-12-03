@@ -32,7 +32,7 @@ Efficient drill-down: `reports action="list"` (`page_size=1`,
 
 ## info
 
-Takes a `query` string (any short question). Returns the company, country,
+Takes no arguments. Returns the company, country,
 engines (with the current Axe and AccessLint versions), the plans on sale, the
 user's own plan, and:
 
