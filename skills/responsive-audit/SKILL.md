@@ -17,8 +17,11 @@ combination has from the ones only some have. Tool details are in the
    engine the plan has: most device differences show up in Axe Core and
    AccessLint Core, rarely in W3C Validator.
 2. **Ask the user** how many pages each report covers (default 100, up to
-   `max_pages`), and whether to add reduced motion. Each report spends credits
-   for its pages: tell them the total (pages × reports) against
+   `max_pages`), whether to add reduced motion, and whether to run the reports
+   **in parallel** (faster) or **one first, then the rest** (every report checks
+   the same pages, see step 5). Parallel is safe for their site: Rocket
+   Validator caps the requests to one host across all reports. Each report
+   spends credits for its pages: tell them the total (pages × reports) against
    `remaining_credits` and wait for their go-ahead before creating anything.
 3. **Pick the devices.** `devices action="list"`: one with `category` `laptop`
    (not the 800×600 "Default"), one with `category` `phone`.
@@ -36,14 +39,18 @@ combination has from the ones only some have. Tool details are in the
    With reduced motion, one more: laptop-light-reduced-motion, as laptop-light
    with `reduced_motion="reduce"`. Add it to every combination only if the user
    asks.
-5. **Same pages in every report.** Create laptop-light first and wait for it
-   to finish. Hidden menus change what the crawler finds on each device, so,
-   when `features.initial_urls_and_exclusions`, give the other reports its page
-   URLs (`web_pages action="list"`) as `initial_urls` with `deep_crawl=false`.
-   Without that feature, compare only the URLs present in every report.
-6. **Create the rest** with identical settings apart from the emulation, each
-   tagged `responsive` plus its combination name. Poll until every report has
-   its counts.
+5. **The pages.** Hidden menus change what the crawler finds on each device,
+   so reports crawled separately can cover different pages.
+   - **In parallel:** create every combination at once (step 6) and compare
+     only the URLs present in every report.
+   - **One first, then the rest:** create laptop-light and wait for it to
+     finish. When `features.initial_urls_and_exclusions`, give the other
+     reports its page URLs (`web_pages action="list"`) as `initial_urls` with
+     `deep_crawl=false`. Without that feature, this gains nothing: run in
+     parallel instead.
+6. **Create the reports** with identical settings apart from the emulation,
+   each tagged `responsive` plus its combination name. Poll until every report
+   has its counts.
 7. **Compare.** For each engine, `common_*_issues action="list"` on every
    report. Match W3C Validator issues by message and Axe/AccessLint issues by
    `rule_id`, and build one table: an issue per row, a combination per column,
