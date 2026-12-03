@@ -53,7 +53,9 @@ AccessLint Core need a paid plan. See https://rocketvalidator.com/pricing.
   the report settings. Rocket Validator's crawler then fetches those public
   pages from its own servers.
 - Reports are stored in your Rocket Validator account. Each MCP request is
-  logged with your account for 90 days.
+  logged with your account for 30 days, without your IP address or any free
+  text from the request. Your prompts and chats never reach Rocket Validator.
+- Privacy policy: https://rocketvalidator.com/privacy
 - Terms: https://rocketvalidator.com/terms
 
 ## Support
