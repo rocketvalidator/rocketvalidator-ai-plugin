@@ -3,17 +3,7 @@
   "mcpServers": {
     "rocket-validator": {
       "type": "streamable-http",
-      "url": "https://rocketvalidator.com/mcp/server",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "mixed",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "url": "https://rocketvalidator.com/mcp/server"
     }
   }
 }
