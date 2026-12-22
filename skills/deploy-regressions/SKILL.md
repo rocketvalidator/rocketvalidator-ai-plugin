@@ -37,6 +37,6 @@ spread or unchanged.
 With `features.schedules`, `create_schedule` with the same settings and
 `every="deploy"`. The schedule runs when the hosting platform calls its deploy
 hook: open the schedule's `rocket_validator_url`, copy the hook URL there and
-add it to the platform's post-deploy notifications
-(https://rocketvalidator.com/docs/deploy-hooks). `schedules action="list_reports"`
-then gives the report of each deploy to compare against the one before it.
+add it to the platform's post-deploy notifications.
+`schedules action="list_reports"` then gives the report of each
+deploy to compare against the one before it.
