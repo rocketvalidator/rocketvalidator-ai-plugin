@@ -16,26 +16,9 @@ triage the results and verify the fixes.
 | `deploy-regressions` skill | Compare a report after a deploy with the one before it, and check every deploy with a schedule |
 | `validate-sitemap` skill | Validate exactly the pages an XML or TXT sitemap lists |
 
-## Install
+## Setup
 
-**Claude Code**
-
-```sh
-claude plugin marketplace add rocketvalidator/rocketvalidator-ai-plugin
-claude plugin install rocket-validator@rocket-validator
-```
-
-**Codex and the ChatGPT desktop app**
-
-```sh
-codex plugin marketplace add rocketvalidator/rocketvalidator-ai-plugin
-```
-
-Then install Rocket Validator from the Plugins Directory.
-
-**Any other MCP client:** add `https://rocketvalidator.com/mcp/server` as a
-remote MCP server. Setup for each client:
-https://rocketvalidator.com/docs/mcp
+See the [Rocket Validator MCP documentation](https://rocketvalidator.com/docs/mcp).
 
 ## Account
 

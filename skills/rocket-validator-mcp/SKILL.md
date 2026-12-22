@@ -7,8 +7,8 @@ description: Use when an AI assistant has the Rocket Validator MCP connected and
 
 ## Overview
 
-Rocket Validator (rocketvalidator.com) crawls a website and validates every page
-with up to three engines in a single crawl:
+Rocket Validator crawls a website and validates every page with up to three
+engines in a single crawl:
 
 | Engine | Checks | CSS selector? |
 |--------|--------|---------------|
@@ -26,9 +26,8 @@ rejects your arguments.
 
 ## Setup
 
-1. **Connect the MCP server.** Streamable HTTP endpoint:
-   `https://rocketvalidator.com/mcp/server`. Setup for Claude, Codex and OpenCode:
-   `https://rocketvalidator.com/docs/mcp`.
+1. **MCP server.** This skill needs the Rocket Validator MCP server, which comes
+   with the plugin. If its tools are missing, tell the user and stop.
 2. **Accounts.** The three guide tools (`w3c_validator_guides`, `axe_guides`,
    `accesslint_guides`) work without signing in. Everything else needs an
    account, and every plan includes the MCP, the free trial too. Any other tool
@@ -74,7 +73,7 @@ enable the other engines the plan includes, and store Axe's manual-review checks
 
 ```
 create_report
-  starting_url="https://example.com"
+  starting_url="<the site's URL>"
   max_pages=<enough to cover the site, up to your_access.max_pages>
   perform_w3c_validator_checks=true  # required, true or false
   perform_axe_checks=true            # if your_access.engines.axe
@@ -156,8 +155,8 @@ Repeat until the criticals are gone.
   a `rocket_validator_url` deep link. Open it to show the findings in the product
   UI, which has its own Highlighter for Axe issues.
 - **Highlight on the live site.** Open the issue's `web_page_url`, then:
-  - Axe / AccessLint: `document.querySelector(selector)` to scroll to and
-    outline the element.
+  - Axe / AccessLint: use the issue's CSS selector to scroll to and outline
+    the element.
   - W3C: no selector; find the `extract` text or line/column in the page source.
 - The **rv-highlighter Chrome extension** (decodes `#rv-highlight=` URL
   fragments) is a separate product and isn't present in automated browsers.
